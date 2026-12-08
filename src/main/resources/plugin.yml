@@ -1,0 +1,5 @@
+name: NovariSkriptPapi
+version: 1.0.0
+main: com.novaris.skriptpapi.NovariSkriptPapi
+api-version: '1.21'
+depend: [PlaceholderAPI, Skript]
